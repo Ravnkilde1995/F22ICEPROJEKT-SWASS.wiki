@@ -15,4 +15,5 @@ Kunden ønsker på et senere tidspunkt at videreudvikle app’en med følgende f
 -    Tilføjelse af forskellige valuta og en valuta omregner
 -    Et grafisk brugerinterface
 -    Opkræve penge
+
 Det vigtigste for kunden er dog de øverste systemkrav, hvor de følgende features eventuelt kan udvikles på et senere tidspunkt.
