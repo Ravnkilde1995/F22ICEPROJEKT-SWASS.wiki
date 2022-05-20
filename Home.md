@@ -1,4 +1,4 @@
-App: SWISS
+# App: SWISS
 
 Kunden ønsker et banksystem (SWISS) til at styre overførsler mellem kunde parter. Det skal være muligt at gemme transaktioner til en database, og overføre penge mellem forskellige brugere. Kunden er en mindre bank, og derfor er formålet med systemet, at det skal være nemt og brugervenligt for bankens kunder at hæve og tilføje penge til deres konto, og overføre penge fra deres egen konto til andre brugeres konto. Derudover skal det være nemt for banken, at holde øje med brugernes aktivitet, ved at informationerne bliver gemt i en database. 
 
